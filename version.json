@@ -7,7 +7,7 @@
   "data_versao": 4,
   "data_link": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-data-v3/data.zip",
   "data_novidades": "• Novas skins de carros e personagens\n• Mapeamentos e giroflex atualizados",
-  "aviso_ativo": false,
+  "aviso_ativo": true,
   "aviso_titulo": "Aviso da Equipe RedPlay",
   "aviso_mensagem": "Estamos em manutenção aguarde alguns instante"
 }
