@@ -4,7 +4,7 @@
   "obrigatoria": true,
   "link_apk": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-v2.0/RedPlay-Games-release.apk",
   "novidades": "• Nova Data atualizada (807 MB)\n• Atualização automática dentro do app\n• Mural de avisos da equipe",
-  "aviso_ativo": false,
+  "aviso_ativo": true,
   "aviso_titulo": "Aviso da Equipe RedPlay",
   "aviso_mensagem": "Bem-vindo ao RedPlay Games!"
 }
