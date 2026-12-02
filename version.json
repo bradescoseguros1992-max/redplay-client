@@ -7,7 +7,7 @@
   "data_versao": 5,
   "data_link": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-data-v3/data.zip",
   "data_novidades": "• Novas skins de caminhão da Petrobras e transporte de madeira\n• Ajustes no som do jogo",
-  "aviso_ativo": true,
+  "aviso_ativo": false,
   "aviso_titulo": "Aviso da Equipe RedPlay",
   "aviso_mensagem": "Boa noite a todos, aproveitem a city! Ass: Gustamentes"
 }
