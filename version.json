@@ -1,13 +1,12 @@
 {
-  "versao_codigo": 30,
-  "versao_nome": "2.1",
+  "versao_codigo": 31,
+  "versao_nome": "2.2",
   "obrigatoria": true,
   "link_apk": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-v2.0/RedPlay-Games-release.apk",
-  "novidades": "• Atualização automática de Data e Skins\n• Mural de avisos da equipe\n• Correção na mira livre e editor de objetos",
-  "data_versao": 4,
+  "novidades": "• Atualização automática GPS Otimizado Bug portao Corrigido, Bug renderizacao ajustado",
+  "data_versao": 5,
   "data_link": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-data-v3/data.zip",
-  "data_novidades": "• Novas skins de carros e personagens\n• Mapeamentos e giroflex atualizados",
+  "data_novidades": "• Novas Skin caminhao da empresa petrobras , skin caminhao trasporte de madeira , ajustes no som do jogo ",
   "aviso_ativo": true,
   "aviso_titulo": "Aviso da Equipe RedPlay",
-  "aviso_mensagem": "boa noite a todos aproventei a city ass:gustamentes"
-}
+  "aviso_mensagem": "boa noite a todos aproventei a city ass:gustament"
