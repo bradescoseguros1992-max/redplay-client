@@ -1,0 +1,12 @@
+{
+  "versao_codigo": 2,
+  "versao_nome": "2.0",
+  "obrigatoria": false,
+  "link_exe": "https://github.com",
+  "novidades": "• Novo Menu Radial de Binds no jogo\n• Notificações em tempo real (Windows Tray, Launcher e In-Game)",
+  "data_versao": 1,
+  "data_link": "https://github.com",
+  "aviso_ativo": false,
+  "aviso_titulo": "Aviso da Equipe RedPlay (PC)",
+  "aviso_mensagem": "Bem-vindo ao RedPlay Games!"
+}
