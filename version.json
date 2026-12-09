@@ -1,13 +1,13 @@
 {
-  "versao_codigo": 34,
-  "versao_nome": "2.5",
+  "versao_codigo": 35,
+  "versao_nome": "2.6",
   "obrigatoria": true,
   "link_apk": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-v2.0/RedPlay-Games-release.apk",
   "novidades": "• Atualização de bugs e notificações",
   "data_versao": 5,
   "data_link": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-data-v3/data.zip",
   "data_novidades": "• Novas skins de caminhão da Petrobras e transporte de madeira\n• Ajustes no som do jogo",
-  "aviso_ativo": true,
+  "aviso_ativo": false,
   "aviso_titulo": "Aviso da Equipe RedPlay",
   "aviso_mensagem": "Boa noite a todos bom jogo"
 }
