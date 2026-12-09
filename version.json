@@ -1,9 +1,9 @@
 {
-  "versao_codigo": 33,
-  "versao_nome": "2.4",
+  "versao_codigo": 34,
+  "versao_nome": "2.5",
   "obrigatoria": true,
   "link_apk": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-v2.0/RedPlay-Games-release.apk",
-  "novidades": "• Novo Menu Radial BIN compacto e sem poluição visual\n• Rolagem livre no histórico do chat\n• Editor de Binds integrado nas configurações do jogo",
+  "novidades": "• Atualização de bugs e notificações",
   "data_versao": 5,
   "data_link": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-data-v3/data.zip",
   "data_novidades": "• Novas skins de caminhão da Petrobras e transporte de madeira\n• Ajustes no som do jogo",
