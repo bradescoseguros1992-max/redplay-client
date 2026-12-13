@@ -1,13 +1,13 @@
 {
-  "versao_codigo": 35,
-  "versao_nome": "2.6",
+  "versao_codigo": 999,
+  "versao_nome": "2.7 - Novo App Brasil Play Red",
   "obrigatoria": true,
   "link_apk": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-v2.0/RedPlay-Games-release.apk",
-  "novidades": "• Atualização de bugs e notificações",
-  "data_versao": 5,
+  "novidades": "• O RedPlay Games agora é Brasil Play Red!\n• Esta atualização obrigatória instala o novo aplicativo oficial.",
+  "data_versao": 3,
   "data_link": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-data-v3/data.zip",
-  "data_novidades": "• Novas skins de caminhão da Petrobras e transporte de madeira\n• Ajustes no som do jogo",
-  "aviso_ativo": false,
-  "aviso_titulo": "Aviso da Equipe RedPlay",
-  "aviso_mensagem": "Boa noite a todos bom jogo"
+  "data_novidades": "• Migração oficial para Brasil Play Red",
+  "aviso_ativo": true,
+  "aviso_titulo": "Mudamos para Brasil Play Red!",
+  "aviso_mensagem": "Atualize agora para baixar o novo aplicativo oficial Brasil Play Red e desinstale a versão antiga."
 }
