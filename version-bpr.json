@@ -1,0 +1,13 @@
+{
+  "versao_codigo": 36,
+  "versao_nome": "2.7",
+  "obrigatoria": true,
+  "link_apk": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-v2.7/Brasil-Play-Red-release.apk",
+  "novidades": "• Nova identidade oficial Brasil Play Red\n• Melhorias de desempenho e notificações",
+  "data_versao": 3,
+  "data_link": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/mobile-data-v3/data.zip",
+  "data_novidades": "• Novas skins de caminhão da Petrobras e transporte de madeira\n• Ajustes no som do jogo",
+  "aviso_ativo": false,
+  "aviso_titulo": "Aviso da Equipe Brasil Play Red",
+  "aviso_mensagem": "Bem-vindo ao Brasil Play Red!"
+}
