@@ -1,6 +1,6 @@
 {
-  "versao_codigo": 3,
-  "versao_nome": "2.1",
+  "versao_codigo": 4,
+  "versao_nome": "2.2",
   "obrigatoria": true,
   "link_exe": "https://github.com/bradescoseguros1992-max/redplay-client/releases/download/pc-launcher-v2.0/RedPlayGamesLauncher.exe",
   "novidades": "• Correcao de bugs\n• Notificações em tempo real (Windows Tray, Launcher e In-Game)",
