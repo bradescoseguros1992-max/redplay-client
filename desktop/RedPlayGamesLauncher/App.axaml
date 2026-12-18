@@ -1,0 +1,36 @@
+<Application
+    x:Class="RedPlayGamesLauncher.App"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Application.Styles>
+        <FluentTheme />
+        <Style Selector="Button">
+            <Setter Property="FontFamily" Value="Inter" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="Padding" Value="14,9" />
+            <Setter Property="Background" Value="#252126" />
+            <Setter Property="Foreground" Value="#F5F1F2" />
+            <Setter Property="BorderBrush" Value="#3C353A" />
+            <Setter Property="BorderThickness" Value="1" />
+        </Style>
+        <Style Selector="Button:pointerover">
+            <Setter Property="Background" Value="#342C32" />
+        </Style>
+        <Style Selector="TextBox">
+            <Setter Property="FontFamily" Value="Inter" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="CornerRadius" Value="9" />
+            <Setter Property="Padding" Value="12,9" />
+            <Setter Property="Background" Value="#1C191D" />
+            <Setter Property="Foreground" Value="#F5F1F2" />
+            <Setter Property="BorderBrush" Value="#413940" />
+        </Style>
+        <Style Selector="ComboBox">
+            <Setter Property="FontFamily" Value="Inter" />
+            <Setter Property="Background" Value="#1C191D" />
+            <Setter Property="Foreground" Value="#F5F1F2" />
+            <Setter Property="BorderBrush" Value="#413940" />
+        </Style>
+    </Application.Styles>
+</Application>

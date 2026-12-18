@@ -1,0 +1,288 @@
+<Window
+    x:Class="RedPlayGamesLauncher.MainWindow"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Brasil Play Red — Launcher"
+    Width="1280"
+    Height="760"
+    MinWidth="980"
+    MinHeight="620"
+    Background="#0D0A0B"
+    WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Image x:Name="BackgroundImage"
+               Stretch="UniformToFill"
+               Opacity="0.66" />
+        <Rectangle Fill="#0D0A0B" Opacity="0.42" />
+        <Grid RowDefinitions="*,30">
+          <Grid Grid.Row="0" ColumnDefinitions="218,*">
+            <Border Grid.Column="0" Background="#E80D0A0B" BorderBrush="#40383D" BorderThickness="0,0,1,0">
+                <Grid RowDefinitions="Auto,Auto,*,Auto" Margin="18,22,16,18">
+                    <StackPanel Grid.Row="0" HorizontalAlignment="Center" Spacing="5">
+                        <Border Width="64" Height="64" CornerRadius="15" Background="#111015"
+                                HorizontalAlignment="Center" ClipToBounds="True">
+                            <Image Source="avares://BrasilPlayRedLauncher/Assets/bpr-logo.jpg"
+                                   Stretch="UniformToFill" />
+                        </Border>
+                        <TextBlock Text="BRASIL PLAY RED" FontSize="13" FontWeight="Bold" LetterSpacing="0.6"
+                                   Foreground="#FFFFFF"
+                                   HorizontalAlignment="Center" Margin="0,5,0,0" />
+                    </StackPanel>
+
+                    <Button Grid.Row="1" Content="SITE OFICIAL" Margin="0,20,0,18" Height="40"
+                            Click="Website_Click" />
+
+                    <StackPanel Grid.Row="2" Spacing="7">
+                        <Button x:Name="NavHome" Content="⌂   Início" HorizontalContentAlignment="Left" Click="NavigateHome_Click" />
+                        <Button x:Name="NavSettings" HorizontalContentAlignment="Left"
+                                ToolTip.Tip="Configurações avançadas em breve"
+                                Click="SettingsComingSoon_Click">
+                            <StackPanel Orientation="Horizontal" Spacing="6">
+                                <TextBlock Text="⚙   Configurações" VerticalAlignment="Center" />
+                                <TextBlock Text="EM BREVE" FontSize="8" Foreground="#F06469"
+                                           VerticalAlignment="Center" />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="NavServers" Content="f   Facebook" Tag="Facebook"
+                                HorizontalContentAlignment="Left" Click="Social_Click" />
+                        <Button x:Name="NavNews" Content="▣   Notícias" Tag="TikTok"
+                                HorizontalContentAlignment="Left" Click="Social_Click" />
+                        <Button x:Name="NavStore" Tag="YouTube" HorizontalContentAlignment="Left" Click="Social_Click">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <Border Width="18" Height="13" CornerRadius="4" Background="#FF0033"
+                                        VerticalAlignment="Center">
+                                    <Path Width="7" Height="8" Fill="White" Stretch="Fill"
+                                          Data="M 0,0 L 7,4 L 0,8 Z"
+                                          HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                </Border>
+                                <TextBlock Text="YouTube" VerticalAlignment="Center" />
+                            </StackPanel>
+                        </Button>
+                        <Button x:Name="NavBinds" Content="⌨   Binds" HorizontalContentAlignment="Left" Click="NavigateBinds_Click" />
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="3" Spacing="3">
+                        <TextBlock Text="SERVIDOR BRASILEIRO" FontSize="9" Foreground="#A7A0A4" />
+                        <TextBlock Text="PT-BR  •  SA-MP" FontSize="11" FontWeight="SemiBold" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <Grid Grid.Column="1" RowDefinitions="58,*">
+                <Grid Grid.Row="0" ColumnDefinitions="*,Auto" Margin="24,10,26,4">
+                    <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                        <Button Content="◈  Discord" Tag="Discord" Click="Social_Click" />
+                        <Button Content="◎  Instagram" Tag="Instagram" Click="Social_Click" />
+                        <Button Content="◉  WhatsApp" Tag="WhatsApp" Click="Social_Click" />
+                        <Button Tag="Kwai" Click="Social_Click">
+                            <StackPanel Orientation="Horizontal" Spacing="6">
+                                <Border Width="16" Height="16" CornerRadius="4" Background="#F58220"
+                                        VerticalAlignment="Center">
+                                    <Path Width="11" Height="10" Fill="White" Stretch="Fill"
+                                          Data="M 0,3 L 5,3 L 10,0 L 10,10 L 5,7 L 0,7 Z"
+                                          HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                </Border>
+                                <TextBlock Text="Kwai" VerticalAlignment="Center" />
+                            </StackPanel>
+                        </Button>
+                    </StackPanel>
+                    <TextBlock Grid.Column="1" x:Name="TopStatusText" Text="CONSULTANDO SERVIDOR"
+                               FontSize="10" FontWeight="Bold" Foreground="#B7ADB2" VerticalAlignment="Center" />
+                </Grid>
+
+                <Grid Grid.Row="1" Margin="24,12,26,24">
+                    <Grid x:Name="HomePage" ColumnDefinitions="*,410">
+                        <StackPanel Grid.Column="0" VerticalAlignment="Bottom" Margin="8,0,24,18" Spacing="10">
+                            <Border Background="#55201B20" CornerRadius="12" Padding="14,11" HorizontalAlignment="Left">
+                                <StackPanel Spacing="4">
+                                    <TextBlock Text="BRASIL PLAY RED" FontSize="12" FontWeight="Bold" Foreground="#F2474C" />
+                                    <TextBlock Text="Sua cidade. Suas regras." FontSize="24" FontWeight="Bold" />
+                                    <TextBlock Text="Entre para jogar com a comunidade Brasil Play Red." FontSize="13" Foreground="#DDD5D9" />
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center" Spacing="12">
+                            <Border x:Name="RemoteNoticeCard" IsVisible="False"
+                                    Background="#E51B171B" BorderBrush="#B3E5252A" BorderThickness="1"
+                                    CornerRadius="14" Padding="14" MaxWidth="460">
+                                <StackPanel Spacing="5">
+                                    <TextBlock x:Name="RemoteNoticeTitle" Text="Aviso da equipe"
+                                               FontSize="13" FontWeight="Bold" Foreground="#FFFFFF" />
+                                    <TextBlock x:Name="RemoteNoticeMessage" Text=""
+                                               FontSize="11" Foreground="#E2E4E9" TextWrapping="Wrap"
+                                               MaxHeight="56" />
+                                    <TextBlock x:Name="RemoteUpdateStatus" Text=""
+                                               FontSize="10" Foreground="#F1C5C8" TextWrapping="Wrap" />
+                                </StackPanel>
+                            </Border>
+
+                            <Border Background="#DD151216" BorderBrush="#B3E5252A" BorderThickness="1"
+                                    CornerRadius="18" Padding="20">
+                                <StackPanel Spacing="14">
+                                    <Grid ColumnDefinitions="Auto,*,Auto">
+                                        <Border Width="42" Height="34" CornerRadius="6" Background="#111015"
+                                                VerticalAlignment="Center" ClipToBounds="True">
+                                            <Image Source="avares://BrasilPlayRedLauncher/Assets/bpr-logo.jpg"
+                                                   Stretch="UniformToFill" />
+                                        </Border>
+                                        <StackPanel Grid.Column="1" Margin="10,0,0,0" VerticalAlignment="Center" Spacing="2">
+                                            <TextBlock Text="Brasil Play Red" FontSize="17" FontWeight="Bold"
+                                                       Foreground="#FFFFFF" />
+                                            <TextBlock Text="Servidor brasileiro" FontSize="11" Foreground="#B9B0B4" />
+                                        </StackPanel>
+                                        <Border x:Name="OnlineBadge" Grid.Column="2" CornerRadius="18"
+                                                Background="#2632302F" Padding="10,6" VerticalAlignment="Center">
+                                            <TextBlock x:Name="OnlineText" Text="● OFFLINE" FontSize="9"
+                                                       FontWeight="Bold" Foreground="#F06A6E" />
+                                        </Border>
+                                    </Grid>
+
+                                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                                        <Border Background="#302A2E33" BorderBrush="#454047" BorderThickness="1" CornerRadius="12" Padding="12">
+                                            <StackPanel Spacing="4">
+                                                <TextBlock Text="JOGADORES" FontSize="9" Foreground="#BEB5B9" />
+                                                <TextBlock x:Name="PlayersText" Text="— / —" FontSize="18" FontWeight="Bold"
+                                                           Foreground="#FFFFFF" />
+                                            </StackPanel>
+                                        </Border>
+                                        <Border Grid.Column="1" Background="#302A2E33" BorderBrush="#454047" BorderThickness="1" CornerRadius="12" Padding="12">
+                                            <StackPanel Spacing="4">
+                                                <TextBlock Text="PING" FontSize="9" Foreground="#BEB5B9" />
+                                                <TextBlock x:Name="PingText" Text="— ms" FontSize="18" FontWeight="Bold" Foreground="#F4C66A" />
+                                            </StackPanel>
+                                        </Border>
+                                    </Grid>
+
+                                    <Grid ColumnDefinitions="*,Auto">
+                                        <StackPanel Spacing="4">
+                                            <TextBlock Text="CONEXÃO" FontSize="9" Foreground="#BEB5B9" />
+                                            <TextBlock Text="Servidor oficial" FontSize="11" FontWeight="SemiBold"
+                                                       Foreground="#E2E4E9" />
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="1" Spacing="4" HorizontalAlignment="Right">
+                                            <TextBlock Text="IDIOMA" FontSize="9" Foreground="#BEB5B9" HorizontalAlignment="Right" />
+                                            <TextBlock Text="PT-BR" FontSize="11" FontWeight="SemiBold"
+                                                       Foreground="#E2E4E9" />
+                                        </StackPanel>
+                                    </Grid>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Background="#D9151216" BorderBrush="#55443C42" BorderThickness="1" CornerRadius="14" Padding="14">
+                                <StackPanel Spacing="8">
+                                    <TextBlock Text="SEU NICK NO SERVIDOR" FontSize="9" Foreground="#C9C0C4" />
+                                    <TextBox x:Name="NicknameInput" Watermark="Ex.: Delegado_Barone" MaxLength="24" />
+                                </StackPanel>
+                            </Border>
+
+                            <Button x:Name="PlayButton" Content="JOGAR" Height="56"
+                                    Background="#E5252A" BorderBrush="#FF5A5F" FontSize="20"
+                                    FontWeight="Black" Click="Play_Click" />
+                            <Button x:Name="InstallButton" Content="INSTALAR / ATUALIZAR ARQUIVOS DO SERVIDOR"
+                                    Height="40" Background="#282226" Click="Install_Click" />
+                            <Button x:Name="OpenPackagePageButton" Content="ABRIR DOWNLOAD NO NAVEGADOR"
+                                    Height="36" IsVisible="False" Click="OpenPackagePage_Click" />
+                            <ProgressBar x:Name="InstallProgressBar" Height="7" Minimum="0" Maximum="100" IsVisible="False" />
+                            <Button x:Name="CancelInstallButton" Content="CANCELAR INSTALAÇÃO" HorizontalAlignment="Right"
+                                    Padding="10,5" IsVisible="False" Click="CancelInstall_Click" />
+                            <TextBlock x:Name="InstallProgressText" Text="" FontSize="10" Foreground="#F2D5D7"
+                                       TextWrapping="Wrap" />
+                            <TextBlock x:Name="HomeStatusText" Text="" FontSize="10" Foreground="#F1C5C8"
+                                       TextWrapping="Wrap" />
+                        </StackPanel>
+                    </Grid>
+
+                    <StackPanel x:Name="ServersPage" IsVisible="False" Spacing="14" MaxWidth="720">
+                        <TextBlock Text="Servidores" FontSize="27" FontWeight="Bold" />
+                        <Border Background="#D9151216" BorderBrush="#B3E5252A" BorderThickness="1" CornerRadius="14" Padding="20">
+                            <StackPanel Spacing="10">
+                                <TextBlock Text="Brasil Play Red" FontSize="18" FontWeight="Bold" />
+                                <TextBlock Text="Endereço protegido" FontSize="13" />
+                                <TextBlock Text="Use o botão JOGAR para conectar ao servidor oficial." Foreground="#CEC4C9" />
+                                <TextBlock x:Name="ServerDetailsStatus" Text="Aguardando consulta…" />
+                                <Button Content="ATUALIZAR ARQUIVOS" HorizontalAlignment="Left" Click="Install_Click" />
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
+
+                    <StackPanel x:Name="NewsPage" IsVisible="False" Spacing="14" MaxWidth="720">
+                        <TextBlock Text="Notícias" FontSize="27" FontWeight="Bold" />
+                        <Border Background="#D9151216" CornerRadius="14" Padding="20">
+                            <TextBlock Text="Nenhuma notícia foi configurada no launcher. A equipe Brasil Play Red pode adicionar um feed oficial nas próximas versões."
+                                       TextWrapping="Wrap" Foreground="#CEC4C9" />
+                        </Border>
+                    </StackPanel>
+
+                    <StackPanel x:Name="StorePage" IsVisible="False" Spacing="14" MaxWidth="720">
+                        <TextBlock Text="YouTube" FontSize="27" FontWeight="Bold" />
+                        <Border Background="#D9151216" CornerRadius="14" Padding="20">
+                            <TextBlock Text="Canal oficial do Brasil Play Red."
+                                       TextWrapping="Wrap" Foreground="#CEC4C9" />
+                        </Border>
+                    </StackPanel>
+
+                    <StackPanel x:Name="BindsPage" IsVisible="False" Spacing="14" MaxWidth="760">
+                        <TextBlock Text="Binds oficiais" FontSize="27" FontWeight="Bold" />
+                        <TextBlock Text="Escolha F2–F12, números, NumPad, letras, Insert, Delete, Home ou End; também pode capturar uma tecla. Os binds pausam enquanto o chat está aberto."
+                                   Foreground="#CEC4C9" TextWrapping="Wrap" />
+                        <Border Background="#D9151216" BorderBrush="#55443C42" BorderThickness="1" CornerRadius="14" Padding="18">
+                            <StackPanel Spacing="12">
+                                <Grid ColumnDefinitions="Auto,180,*" ColumnSpacing="8">
+                                    <TextBlock Text="Tecla do Menu Radial" VerticalAlignment="Center"
+                                               Foreground="#E2E4E9" />
+                                    <ComboBox Grid.Column="1" x:Name="RadialMenuKeyInput" />
+                                    <TextBlock Grid.Column="2" Text="Abre até seis comandos; pausa durante o chat."
+                                               VerticalAlignment="Center" FontSize="10" Foreground="#B9B0B4"
+                                               TextWrapping="Wrap" />
+                                </Grid>
+                                <Grid ColumnDefinitions="150,Auto,*,Auto" ColumnSpacing="8">
+                                    <ComboBox x:Name="BindKeyInput" />
+                                    <Button Grid.Column="1" Content="CAPTURAR" Click="CaptureBindKey_Click" />
+                                    <TextBox Grid.Column="2" x:Name="BindCommandInput" Watermark="/ligar" MaxLength="64" />
+                                    <Button Grid.Column="3" Content="ADICIONAR" Background="#E5252A" Click="AddBind_Click" />
+                                </Grid>
+                                <ItemsControl x:Name="BindsList">
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Border Background="#282226" CornerRadius="9" Padding="10" Margin="0,0,0,7">
+                                                <Grid ColumnDefinitions="84,*,Auto">
+                                                    <TextBlock Text="{Binding Key}" FontWeight="Bold" VerticalAlignment="Center" />
+                                                    <TextBlock Grid.Column="1" Text="{Binding Command}" Foreground="#F2D5D7" VerticalAlignment="Center" />
+                                                    <Button Grid.Column="2" Content="Remover" Tag="{Binding}" Click="RemoveBind_Click" Padding="10,5" />
+                                                </Grid>
+                                            </Border>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                                <Button Content="SALVAR BINDS" HorizontalAlignment="Left" Click="SaveBinds_Click" />
+                            </StackPanel>
+                        </Border>
+                        <TextBlock x:Name="BindsStatusText" Foreground="#F1C5C8" TextWrapping="Wrap" />
+                    </StackPanel>
+                </Grid>
+          </Grid>
+          </Grid>
+          <Button Grid.Row="1" x:Name="DeveloperCreditsButton"
+                  Content="Desenvolvido por Sullver Design • Todos os direitos reservados • Copyright © 2026 • Versão 2.3 • Criado por Augusto Sullver"
+                  HorizontalAlignment="Center" VerticalAlignment="Center" Padding="8,3"
+                  Background="Transparent" BorderThickness="0" Foreground="#9CA3AF" FontSize="10"
+                  Click="DeveloperCredits_Click">
+              <Button.Styles>
+                  <Style Selector="Button:pointerover">
+                      <Setter Property="Foreground" Value="#FFFFFF" />
+                  </Style>
+                  <Style Selector="Button:pressed">
+                      <Setter Property="Foreground" Value="#E5252A" />
+                  </Style>
+              </Button.Styles>
+          </Button>
+        </Grid>
+        <Border x:Name="InfoToast" IsVisible="False"
+                HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,38"
+                Background="#F21B171B" BorderBrush="#66534B51" BorderThickness="1"
+                CornerRadius="10" Padding="14,8">
+            <TextBlock x:Name="InfoToastText" Foreground="#E2E4E9" FontSize="12" />
+        </Border>
+    </Grid>
+</Window>
